@@ -1,0 +1,19 @@
+{
+  "name": "calculadora-imc",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "parcel index.html --open chrome",
+    "build": "parcel build index.html"
+  },
+  "keywords": ["calculadora", "imc"],
+  "author": "Moisés Olimpio",
+  "license": "MIT",
+  "description": "Projeto de uma calculadora de IMC em React para estudos",
+  "dependencies": {
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  }
+}
